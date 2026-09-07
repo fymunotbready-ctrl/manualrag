@@ -1,0 +1,10 @@
+[
+  {"q": "ISS period?", "must_include": "92"},
+  {"q": "watt hours ten lights five hours", "must_include": "500"},
+  {"q": "Hohmann how many burns", "must_include": "two"},
+  {"q": "period from mean motion", "must_include": "1440"},
+  {"q": "What is escape speed formula", "must_include": "sqrt"},
+  {"q": "What equals watts times hours", "must_include": "Watt-hour"},
+  {"q": "circular orbit gravitational acceleration", "must_include": "gravitational"},
+  {"q": "sun hours guarantee", "must_include": "not a guarantee"}
+]

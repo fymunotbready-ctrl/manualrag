@@ -1,3 +1,19 @@
+
+
+![Tests](https://github.com/fymunotbready-ctrl/manualrag/actions/workflows/test.yml/badge.svg)
+
+
+
+
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+
+
+
+
+![License](https://img.shields.io/badge/license-MIT-green)
+
+
+
 # ManualRAG
 
 Ask a technical note. Every answer must point at a sentence.
@@ -19,3 +35,16 @@ Fine-tuned LLM, "replaces engineers."
 python3 rag.py
 python3 eval_rag.py
 ```
+
+## Project Structure
+
+.
+├── src/            # source code
+├── tests/          # unit tests
+├── .github/workflows/test.yml   # CI: runs tests on every push
+├── LICENSE
+└── README.md
+
+## Running
+
+python3 -m unittest discover -s tests -t .

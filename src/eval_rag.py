@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-from rag import answer
+from src.rag import answer
 
 GOLD = [
     {"q": "ISS period?", "must_include": "92"},
