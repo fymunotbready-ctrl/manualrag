@@ -1,0 +1,8 @@
+[S1] A circular orbit holds when gravitational acceleration equals centripetal acceleration.
+[S2] Orbital period T for a circular orbit is 2π times sqrt(a^3 / GM) where a is the orbit radius.
+[S3] The ISS orbits near 400 km altitude and has a period of about 92 minutes.
+[S4] Watt-hour (Wh) equals watts times hours. Ten 10 W lights for 5 hours use 500 Wh.
+[S5] A Hohmann transfer between two circular orbits uses two burns: one to raise the ellipse, one to circularize.
+[S6] Escape speed from radius r is sqrt(2GM / r).
+[S7] Sun-hours in a sizing model are an assumption, not a guarantee of weather.
+[S8] Mean motion n in rev/day gives period minutes as 1440 / n.
